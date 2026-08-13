@@ -1,0 +1,123 @@
+:root {
+    --bg: #4d5769;
+    --text: #f7fbff;
+}
+
+html, body {
+    margin: 0;
+    min-height: 100%;
+    height: 100%;
+    background: #4d5769 !important;
+    color: var(--text);
+}
+
+body {
+    background-color: #4d5769 !important;
+}
+
+.hero-panel {
+    text-align: center;
+    min-height: 100vh;
+    width: 100%;
+    background: #0f1217 !important;
+    box-sizing: border-box;
+    padding: 1rem;
+}
+
+.hero-panel .carousel {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 0;
+    justify-content: flex-start;
+    align-items: center;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding: 0;
+    scrollbar-width: none;
+}
+
+.hero-panel .carousel::-webkit-scrollbar {
+    display: none;
+}
+
+.hero-panel .carousel-item {
+    flex: 0 0 100%;
+    max-width: 100%;
+    scroll-snap-align: start;
+    position: relative;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 1.5rem;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
+}
+
+.hero-panel .carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    filter: blur(1.2px);
+    opacity: 0.92;
+    transform: scale(1.02);
+}
+
+.hero-panel .carousel-item::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.25);
+    pointer-events: none;
+}
+
+.hero-panel .carousel-card-content {
+    position: absolute;
+    top: 1.2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    z-index: 2;
+    color: #ffffff;
+    text-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+    width: calc(100% - 2rem);
+    max-width: 640px;
+    pointer-events: none;
+}
+
+.hero-panel .carousel-card-content h2 {
+    margin: 0;
+    font-family: 'Oswald', 'Arial Black', sans-serif;
+    font-size: clamp(1.75rem, 3vw, 2.6rem);
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #ffffff;
+    text-shadow:
+      -1px -1px 0 rgba(0, 0, 0, 0.85),
+      1px -1px 0 rgba(0, 0, 0, 0.85),
+      -1px 1px 0 rgba(0, 0, 0, 0.85),
+      1px 1px 0 rgba(0, 0, 0, 0.85);
+    -webkit-text-stroke: 0.8px rgba(0, 0, 0, 0.9);
+}
+
+.hero-panel .carousel-card-content p {
+    margin: 0.45rem auto 0;
+    font-size: 1rem;
+    opacity: 0.85;
+}
+
+.hero-panel .carousel-card-content .rating {
+    margin-top: 0.35rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-size: 0.95rem;
+    color: #ffd86f;
+    opacity: 0.95;
+}
+
+.hero-panel .carousel-item .absolute {
+    position: absolute;
+    z-index: 2;
+}
+
